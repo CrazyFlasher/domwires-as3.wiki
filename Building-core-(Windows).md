@@ -7,4 +7,4 @@
   - **FLASH_PLAYER_EXE** - path to flash standalone exe (for unit tests)
 4. Open CMD and target to **/domwires/build/ant/** folder
 5. Type **ant** and build process will start
-6. When build finish with success result, all modules with documents will appear here: **domwires/out/swc/**
+6. When build finish with success result, swc and docs will appear here: **domwires/core/out/**
